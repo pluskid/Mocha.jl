@@ -3,7 +3,7 @@
 ## v0.3.1 2018.03.19
 
 * Infrastructure
-  * Fix compatability with Memento
+  * Fix compatibility with Memento
 
 ## v0.3.0 2017.11.07
 
@@ -27,15 +27,15 @@ changes with major version numbering.
 ## v0.1.2 2016.03.23
 
 * Infrastructure
-  * Fix compatability with Julia v0.5
-  * Fix compatability with cuDNN v4
+  * Fix compatibility with Julia v0.5
+  * Fix compatibility with cuDNN v4
 * Network
   * Faster neurons (@uschmidt83)
 
 ## v0.1.1 2016.02.29
 
 * Infrastructure
-  * Fix compatability with Julia v0.5 nightly
+  * Fix compatibility with Julia v0.5 nightly
   * Fix blasfunc compatibility (@elehcim)
   * Improved computation performance for neurons on CPU backend (@uschmidt83)
 
@@ -44,7 +44,7 @@ changes with major version numbering.
 To celebrate the release of Julia v0.4 and increased involvement from the community of the development of Mocha.jl, we decided to have a v0.1.0 release.
 
 * Infrastructure
-  * Backward compatibility with Julia v0.3, and Julia v0.4 compatability
+  * Backward compatibility with Julia v0.3, and Julia v0.4 compatibility
   * Solver refactoring (@benmoran, @CarloLucibello)
   * Adam Solver (@benmoran)
   * Improved compatibility on Windows (@droidicus)
@@ -63,7 +63,7 @@ To celebrate the release of Julia v0.4 and increased involvement from the commun
 
 * Infrastructure
   * Add JLD.jl in REQUIREMENT as it becomes an independent package
-  * Fix a Julia v0.4-dev compatability
+  * Fix a Julia v0.4-dev compatibility
 * Interface
   * GraphViz visualization for network architecture
 
